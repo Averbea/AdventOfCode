@@ -5,10 +5,11 @@
     Author = Alexe Simon
     Date = 06/12/2018
  '''
-from dateutil.utils import today
+
+import datetime
 
 from utils.initutils import init_day, init_multiple
-import datetime
+
 
 def main():
 
