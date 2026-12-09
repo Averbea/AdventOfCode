@@ -72,3 +72,14 @@ abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
 <p>So, in this example, the password is <code><em>dceacbed</em></code>.</p>
 <p>Using the seed, password start, and password length given to you by the Elves, <em>what is the password?</em></p>
 </article>
+<p>Your puzzle answer was <code>krbknbpwkngqpwkr</code>.</p><article class="day-desc"><h2 id="part2">--- Part Two ---</h2><p>The pass facility warden says the pass password word does not pass. The Elves look worried for a moment, but then realize they forgot to tell you about a recent change to the security protocol:</p>
+<p>You need to add <code>100000000000000</code> to the "Password start" value.</p>
+<p>So, using the same example as before:</p>
+<pre><code>Seed: abcde
+Password start: 60
+Password length: 8
+</code></pre>
+<p>The actual password start value you would need to use in this example is <code>100000000000060</code>. After running the string extension algorithm a bit longer, you can find the correct password in the extended string by looking at the 8 letters starting with the 100000000000060th letter: <code><em>edebcaac</em></code>.</p>
+<p>Add <code>100000000000000</code> to your password start. <em>What is the new password?</em></p>
+</article>
+<p>Your puzzle answer was <code>bgqkwkrbgqpwnkrb</code>
